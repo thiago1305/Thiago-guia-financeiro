@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Thiago — Seu Guia Financeiro</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background: #f4f4f4; }
+        .header { background: #333; color: white; padding: 20px; text-align: center; }
+        .nav { display: flex; justify-content: center; background: #444; }
+        .nav a { color: white; padding: 14px 20px; text-decoration: none; }
+        .nav a:hover { background: #666; }
+        .content { padding: 20px; display: none; }
+        .active { display: block; }
+        h2 { color: #333; }
+        ul { line-height: 1.8; }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <h1>Thiago — Seu Guia Financeiro</h1>
+</div>
+
+<div class="nav">
+    <a href="#" onclick="showTab('renda-extra')">Renda Extra</a>
+    <a href="#" onclick="showTab('gerenciar-dinheiro')">Gerenciar Dinheiro</a>
+    <a href="#" onclick="showTab('ganhar-pdfs')">Ganhar com PDFs</a>
+</div>
+
+<div id="renda-extra" class="content active">
+    <h2>Como Fazer Renda Extra</h2>
+    <ul>
+        <li>Vender Produtos Online (Shopee, OLX, Mercado Livre)</li>
+        <li>Freelancer (Workana, Fiverr, 99Freelas)</li>
+        <li>Aulas Particulares (reforço escolar, música, línguas)</li>
+        <li>Revenda de Produtos em Atacado</li>
+        <li>Bicos e Trabalhos de Fim de Semana</li>
+    </ul>
+</div>
+
+<div id="gerenciar-dinheiro" class="content">
+    <h2>Dicas para Gerenciar Seu Dinheiro</h2>
+    <ul>
+        <li>Monte um orçamento mensal (anote todas as entradas e saídas)</li>
+        <li>Priorize quitar dívidas com juros altos</li>
+        <li>Separe pelo menos 10% da sua renda para uma reserva de emergência</li>
+        <li>Evite compras por impulso — espere 24h antes de decidir</li>
+        <li>Busque sempre negociar descontos à vista</li>
+    </ul>
+</div>
+
+<div id="ganhar-pdfs" class="content">
+    <h2>Como Ganhar Dinheiro com PDFs</h2>
+    <ul>
+        <li>Crie eBooks e venda em plataformas como Hotmart e Kiwify</li>
+        <li>Monte apostilas de estudo e venda para estudantes</li>
+        <li>Ofereça templates e planners (planejamento diário, financeiro, etc.)</li>
+        <li>Venda resumos de livros e materiais educativos</li>
+        <li>Crie PDFs de tutoriais e manuais práticos</li>
+    </ul>
+</div>
+
+<script>
+    function showTab(tabId) {
+        var contents = document.querySelectorAll('.content');
+        contents.forEach(function(content) {
+            content.classList.remove('active');
+        });
+        document.getElementById(tabId).classList.add('active');
+    }
+</script>
+
+</body>
+</html>
